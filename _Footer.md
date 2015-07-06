@@ -1,1 +1,1 @@
-*Gamer - refers to the demographic that would use this application. Gamer refers to the individual person.
+* _Gamer_ - refers to the demographic that would use this application. Gamer refers to the individual person.

@@ -1,4 +1,4 @@
-_Lead Programmer_ - Nicholas "The Pope" Pope
+_Lead Programmer_ - Nicholas Pope
 
 _Lead Graphic Designer_ - Candace Hoeckley - [Bad Design is Scary](http://baddesignisscary.com/)
 

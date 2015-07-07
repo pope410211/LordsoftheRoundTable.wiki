@@ -1,3 +1,12 @@
 ### Scroll of Stories
 
 A gamer can find a group so that they can game together.
+
+A gamer can be introduced to a new game so that they can expand their gaming library.
+
+A gamer can find tutorials of games so they know how to play their new game.
+
+A group can post so that they can find new players.
+
+A gamer can recommend games so that other players may try them.
+

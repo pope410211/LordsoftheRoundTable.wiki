@@ -13,3 +13,11 @@ A gamer can recommend games so that other players may try them.
 A gamer can view reviews so they can better make a better play/purchase decision.
 
 A user can add a new game so that players may find/experience it.
+
+---
+
+#### Scrolls of Intrigue (only for experienced web wizard)
+
+A user can click on a buy link to amazon.com so they can purchase the game.
+
+

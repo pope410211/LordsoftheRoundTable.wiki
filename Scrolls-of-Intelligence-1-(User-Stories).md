@@ -11,3 +11,5 @@ A group can post so that they can find new players.
 A gamer can recommend games so that other players may try them.
 
 A gamer can view reviews so they can better make a better play/purchase decision.
+
+A user can add a new game so that players may find/experience it.

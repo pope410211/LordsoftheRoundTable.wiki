@@ -10,7 +10,8 @@ A group can post so that they can find new players.
 
 [A user can rate and review to assist in other users making a decision.](https://github.com/pope410211/LordsoftheRoundTable/issues/7)  
 
-[A user can login so that they can create/edit/review content.](https://github.com/pope410211/LordsoftheRoundTable/issues/5)   
+[A user can login so that they can create/edit/review content.](https://github.com/pope410211/LordsoftheRoundTable/issues/5)     
+
 A gamer can view reviews so they can better make a better play/purchase decision.
 
 A user can add a new game so that players may find/experience it.  

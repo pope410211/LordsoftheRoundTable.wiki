@@ -16,7 +16,9 @@ A gamer can view reviews so they can better make a better play/purchase decision
 
 A user can add a new game so that players may find/experience it.  
 
-[A User can Use the header to navigate the website.](https://github.com/pope410211/LordsoftheRoundTable/issues/4)
+[A User can Use the header to navigate the website.](https://github.com/pope410211/LordsoftheRoundTable/issues/4)  
+
+A User can log out so that...
 
 
 

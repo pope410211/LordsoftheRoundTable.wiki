@@ -32,6 +32,6 @@ A gamer can find tutorials of games so they know how to play their new game.
 
 ---
 
-### Scrolls of interplane dimension (AKA DON"T USE)
+#### Scrolls of interplane dimension (AKA DON"T USE)
 
 A gamer can be introduced to a new game so that they can expand their gaming library.

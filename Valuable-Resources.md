@@ -17,3 +17,5 @@ curl http://boardgamegeek.com/xmlapi/boardgame/167698\?stats\=1
 ***
 [_Firebase_](https://www.firebase.com/account/#/)
 ***
+[_Color Palette_](http://www.colourlovers.com/palette/3816533/Medieval_Fantasy)
+***

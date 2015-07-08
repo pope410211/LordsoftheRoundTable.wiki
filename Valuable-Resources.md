@@ -17,7 +17,9 @@ curl http://boardgamegeek.com/xmlapi/boardgame/167698\?stats\=1
 ***
 [_Firebase_](https://www.firebase.com/account/#/)
 ***
-[_Color Palette_](http://www.colourlovers.com/palette/3816533/Medieval_Fantasy)
-<a href="http://www.colourlovers.com/palette/3816533/Medieval_Fantasy" target="_blank"><img src="http://www.colourlovers.com/images/badges/p/3816/3816533_Medieval_Fantasy.png" style="width: 240px; height: 120px; border: 0 none;" alt="Medieval_Fantasy" /></a><br /><span style="font-size: 10px; color: #5e5e5e;"><a href="http://www.colourlovers.com/color" target="_blank" style="font-size: 10px; color: #5e5e5e;">Color</a> by <a href="http://www.colourlovers.com/" target="_blank" style="font-size: 10px; color: #5e5e5e;">COLOURlovers</a></span>
+[_Color Palette_](http://www.colourlovers.com/palette/3816533/Medieval_Fantasy)   
+
+
+<img src="http://www.colourlovers.com/images/badges/p/3816/3816533_Medieval_Fantasy.png" style="width: 240px; height: 120px; border: 0 none;" alt="Medieval_Fantasy" /></a><br /><span style="font-size: 10px; color: #5e5e5e;"><a href="http://www.colourlovers.com/color" target="_blank" style="font-size: 10px; color: #5e5e5e;"></a><a href="http://www.colourlovers.com/" target="_blank" style="font-size: 10px; color: #5e5e5e;"></span>
 ***
 [_Invision Mockups_](http://invis.io/NW3I4B1ZE)

@@ -11,6 +11,8 @@ curl http://boardgamegeek.com/xmlapi/boardgame/167698\?stats\=1
 ***
 [_Bootstrap_](http://getbootstrap.com/)
 ***
+[_UI-Router Tutorial_](https://scotch.io/tutorials/angular-routing-using-ui-router_
+***
 [_Meetup.com -API_](http://www.meetup.com/meetup_api/)  
 ***
 [_Youtube.com -API_](https://developers.google.com/youtube/)   

@@ -13,6 +13,8 @@ curl http://boardgamegeek.com/xmlapi/boardgame/167698\?stats\=1
 ***
 [_UI-Router Tutorial_](https://scotch.io/tutorials/angular-routing-using-ui-router)
 ***
+[_Stackoverflow--Login w/ different services_](http://stackoverflow.com/questions/31347676/how-to-save-the-google-login-as-an-app-user/31348315#31348315)
+***
 [_Meetup.com -API_](http://www.meetup.com/meetup_api/)  
 ***
 [_Youtube.com -API_](https://developers.google.com/youtube/)   

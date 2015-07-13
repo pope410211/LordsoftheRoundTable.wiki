@@ -15,6 +15,8 @@ curl http://boardgamegeek.com/xmlapi/boardgame/167698\?stats\=1
 ***
 [_Stackoverflow--Login w/ different services_](http://stackoverflow.com/questions/31347676/how-to-save-the-google-login-as-an-app-user/31348315#31348315)
 ***
+[_Firebase-Login-Auth-EX_](http://jsfiddle.net/firebase/a221m6pb/embedded/result,js/)
+***
 [_Meetup.com -API_](http://www.meetup.com/meetup_api/)  
 ***
 [_Youtube.com -API_](https://developers.google.com/youtube/)   

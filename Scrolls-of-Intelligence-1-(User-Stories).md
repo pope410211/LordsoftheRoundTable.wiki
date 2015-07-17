@@ -11,7 +11,7 @@ A gamer can add a new game so that players may find/experience it.
 
 A gamer can find a group so that they can game together.
 
-A group can post so that they can find new players.
+[A gamer can create an Ad(vertisment) for additional gamers so that they can connect with a new gamer[to his group/guild]](https://github.com/pope410211/LordsoftheRoundTable/issues/10)
 
 [A gamer can rate and review to assist in other users making a decision.](https://github.com/pope410211/LordsoftheRoundTable/issues/7)      
 
